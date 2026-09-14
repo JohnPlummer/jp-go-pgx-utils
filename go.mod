@@ -6,7 +6,7 @@ require (
 	github.com/JohnPlummer/jp-go-config v0.5.4
 	github.com/JohnPlummer/jp-go-errors v1.1.5
 	github.com/golang-migrate/migrate/v4 v4.19.1
-	github.com/jackc/pgx/v5 v5.10.0
+	github.com/jackc/pgx/v5 v5.11.0
 	github.com/stretchr/testify v1.11.1
 	github.com/testcontainers/testcontainers-go v0.43.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.43.0
